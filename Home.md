@@ -15,11 +15,11 @@ Bienvenido a la wiki del repositorio correspondiente al **Problema 1: Cálculo d
 
 Conforme al modelo de rotación colaborativa entre problemas:
 
-| Paso | Descripción | Rama Git / Fichero | Pareja Responsable |
+| Paso | Descripción | Rama Git / Fichero | Responsables |
 | :--- | :--- | :--- | :--- |
-| **Paso 1** | Implementación del programa en Maven (lógica de dominio y CLI) | Rama `develop` | *[Pareja 1]* |
-| **Paso 2** | Diseño formal de casos de prueba teóricos | `documents/ISO2-2026-GrupoC2.05-Testing-P1.pdf` | *[Pareja 2]* |
-| **Paso 3** | Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | *[Pareja 3]* |
+| **Paso 1** | Implementación del programa en Maven (lógica de dominio y CLI) | Rama `develop` | **Sub-equipo 1:** Óscar Aceña Herrera y Rodrigo Juanes Díaz-Carralero |
+| **Paso 2** | Diseño formal de casos de prueba teóricos | `documents/ISO2-2026-GrupoC2.05-Testing-P1.pdf` | **Sub-equipo 2:** Gabriel Martín García-Aranda y Miguel Ángel León Mata |
+| **Paso 3** | Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | **Sub-equipo 3:** Pedro Molero Arenas, Rubén León Castellanos y Javier Prieto Jaime |
 
 ---
 
