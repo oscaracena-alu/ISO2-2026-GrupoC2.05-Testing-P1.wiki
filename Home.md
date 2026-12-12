@@ -18,8 +18,8 @@ Conforme al modelo de rotación colaborativa entre problemas:
 | Paso | Descripción | Rama Git / Fichero | Responsables |
 | :--- | :--- | :--- | :--- |
 | **Paso 1** | ✅ Implementación del programa en Maven (lógica de dominio y CLI) | Rama `develop` | **Sub-equipo 1:** Óscar Aceña Herrera (`@oscaracena-alu`) y Rodrigo Juanes Díaz-Carralero (`@Rodrigo-Juanes`) |
-| **Paso 2** | 🟡 Diseño formal de casos de prueba teóricos | `documents/ISO2-2026-GrupoC2.05-Testing-P1.pdf` | **Sub-equipo 2:** Gabriel Martín García-Aranda (`@GabrielM67`) y Miguel Ángel León Mata (`@Miguel-Angel-14`) |
-| **Paso 3** | ⏳ Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | **Sub-equipo 3:** Pedro Molero Arenas (`@pedro-molero`), Rubén León Castellanos (`@Ruben179`) y Javier Prieto Jaime (`@JaviP19`) |
+| **Paso 2** | ✅ Diseño formal de casos de prueba teóricos | `documents/ISO2-2026-GrupoC2.05-Testing-P1.pdf` | **Sub-equipo 2:** Gabriel Martín García-Aranda (`@GabrielM67`) y Miguel Ángel León Mata (`@Miguel-Angel-14`) |
+| **Paso 3** | ✅ Implementación de tests unitarios (JUnit) y cobertura | Rama `hotfix` | **Sub-equipo 3:** Pedro Molero Arenas (`@pedro-molero`), Rubén León Castellanos (`@Ruben179`) y Javier Prieto Jaime (`@JaviP19`) |
 
 > **Leyenda de estado:** ✅ Completado | 🟡 En progreso | ⏳ Pendiente
 
@@ -45,18 +45,21 @@ Conforme al modelo de rotación colaborativa entre problemas:
 * **Umbral exigido:** Cobertura $\ge 80\%$ en métodos críticos de negocio.
 
 ### Resumen de Ejecución de Pruebas (Surefire)
-* **Total de pruebas ejecutadas:** *[Pendiente]*
-* **Pruebas superadas:** *[Pendiente]*
-* **Fallos / Errores:** 0
+* **Total de pruebas ejecutadas:** 15 (13 en `EstanciaTest` + 1 en `FechaHoraTest` + 1 en `CalculadoraParkingTest`)
+* **Pruebas superadas:** 15
+* **Fallos / Errores / Omitidas:** 0
 
 ### Resultados de Cobertura de Código (JaCoCo)
 
 | Paquete / Clase | % Instrucciones | % Ramas | % Líneas | % Métodos | Estado |
 | :--- | :---: | :---: | :---: | :---: | :---: |
-| *[Paquetes / Clases bajo prueba]* | *—* | *—* | *—* | *—* | ⏳ Pendiente de ejecución |
-| **Total Proyecto** | **—** | **—** | **—** | **—** | ⏳ Pendiente de ejecución |
+| `domain.Estancia` | 100 % (78/78) | 100 % (10/10) | 100 % (21/21) | 100 % (4/4) | ✅ |
+| `domain.FechaHora` | 100 % (19/19) | — | 100 % (5/5) | 100 % (3/3) | ✅ |
+| `exceptions.*` (2 clases) | 100 % (8/8) | — | 100 % (4/4) | 100 % (2/2) | ✅ |
+| `ui.CalculadoraParking` | 95,0 % (57/60) | — | 93,3 % (14/15) | 66,7 % (2/3) | ✅ |
+| **Total Proyecto** | **98,2 % (162/165)** | **100 % (10/10)** | **97,8 % (44/45)** | **91,7 % (11/12)** | **✅ Superado ($\ge 80\%$)** |
 
-> *(Una vez finalizado el Paso 3, se adjuntará aquí captura o tabla definitiva del reporte generado en `target/site/jacoco/index.html`).*
+![Informe de cobertura JaCoCo](test-coverage.png)
 
 ---
 
