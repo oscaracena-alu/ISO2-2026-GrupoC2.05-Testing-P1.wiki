@@ -57,3 +57,14 @@ Conforme al modelo de rotación colaborativa entre problemas:
 | **Total Proyecto** | **—** | **—** | **—** | **—** | ⏳ Pendiente de ejecución |
 
 > *(Una vez finalizado el Paso 3, se adjuntará aquí captura o tabla definitiva del reporte generado en `target/site/jacoco/index.html`).*
+
+---
+
+## 🤖 Uso de Inteligencia Artificial
+
+* **Herramientas y modelos:** **Antigravity (Gemini 4 Hydrogen)** (Sub-equipo 1), **Claude** y **ChatGPT** (Sub-equipos 2 y 3). Servicios en la nube, sin cuantización local.
+* **Forma de trabajo (*Man-in-the-Loop*):** Validación previa de la propuesta antes de escribir código o documentación, ajuste humano frente al enunciado, generación asistida y validación final de pruebas y cobertura.
+* **Aplicación por fase:**
+  * **Paso 1 (Implementación Maven):** Asistencia en estructura de dominio y excepciones (Antigravity / Gemini 4 Hydrogen).
+  * **Paso 2 (Diseño teórico y LaTeX):** Apoyo en particiones, valores límite, tablas lógicas y redacción (Claude / ChatGPT).
+  * **Paso 3 (JUnit y JaCoCo):** Apoyo en tests parametrizados y verificación de cobertura (Claude / ChatGPT).
